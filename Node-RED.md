@@ -14,4 +14,4 @@ If inside Node-RED you were to write to the `/data` folder then the host would s
 
 The flow writes the file `/data/test.txt` and it is visible in the host as `~/IOTstack/volumes/nodered/data/test.txt`
 
-I would be a good idea to use a sub directory in /data to separate out the files
+Remember, files and directories in the volume are persistent between restarts. If you save your data elsewhere it will be destroyed should you restart. Creating a subdirectory in volume i.e. `/data/storage/` would be advised
