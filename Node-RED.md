@@ -1,13 +1,14 @@
-# Node-RED
-https://hub.docker.com/r/nodered/node-red
+# References
+[docker](https://hub.docker.com/r/nodered/node-red)
+[website](https://nodered.org/)
 
-## Build warning
+# Build warning
 The Node-RED build will complain about several issues. This is completely normal behaviour.
 
-## SQLite
+# SQLite
 Thanks to @fragolinux the SQLite node will install now. WARNING it will output many error and will look as if it has gotten stuck. Just give it time and it will continue.  
 
-## GPIO
+# GPIO
 To communicate to your Pi's GPIO you need to use the `node-red-node-pi-gpiod` node. It allowes you to connect to multiple Pis from the same nodered service.
 
 You need to make sure that pigpdiod is running. The recommended method is listed [here](https://github.com/node-red/node-red-nodes/tree/master/hardware/pigpiod)
@@ -22,7 +23,7 @@ sudo apt-get install pigpio python-pigpio python3-pigpio
 
 Drop the gpio node and use your Pi's IP. Example: 192.168.1.123 (127.0.0.1 won't work because this is the local address of every computer'.)
 
-## Securing Node-RED
+# Securing Node-RED
 To secure Node-RED you need a password hash. There is a terminal script `./services/nodered/terminal.sh` execute it to get into the terminal.
 Copy the helper text `node -e ..... PASSWORD`, paste it and change your password to get a hash.
 
