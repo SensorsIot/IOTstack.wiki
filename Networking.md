@@ -7,12 +7,6 @@ Check the docker-compose.yml to see which ports have been used
 ![net](https://user-images.githubusercontent.com/46672225/66702353-0bcc4080-ed07-11e9-994b-62219f50b096.png)
 
 # Examples
-You want to connect your nodered to your mqtt server.
-In nodered drop an mqtt node, when you need to specify the address type `mosquitto`
-
-You want to connect to your influxdb from grafana. 
-You are in the Docker network and you need to use the name of the Container.
-The address you specify in the grafana is http://influxdb:8086
-
-You want to connect to the web interface of grafana from your laptop.
-Now you are outside the container environment you type PI's IP eg 192.168.n.m:3000
+- You want to connect your nodered to your mqtt server. In nodered drop an mqtt node, when you need to specify the address type `mosquitto`
+- You want to connect to your influxdb from grafana. You are in the Docker network and you need to use the name of the Container. The address you specify in the grafana is `http://influxdb:8086`
+- You want to connect to the web interface of grafana from your laptop. Now you are outside the container environment you type PI's IP eg 192.168.n.m:3000
