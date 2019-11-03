@@ -1,3 +1,34 @@
+# Node-RED
+https://hub.docker.com/r/nodered/node-red
+
+## Build warning
+The Node-RED build will complain about several issues. This is completely normal behaviour.
+
+## SQLite
+Thanks to @fragolinux the SQLite node will install now. WARNING it will output many error and will look as if it has gotten stuck. Just give it time and it will continue.  
+
+## GPIO
+To communicate to your Pi's GPIO you need to use the `node-red-node-pi-gpiod` node. It allowes you to connect to multiple Pis from the same nodered service.
+
+You need to make sure that pigpdiod is running. The recommended method is listed [here](https://github.com/node-red/node-red-nodes/tree/master/hardware/pigpiod)
+You run the following command `sudo nano /etc/rc.local` and add the line `/usr/bin/pigpiod` above `exit 0` and reboot the Pi. There is an option to secure the service see the writeup for further instuctions.
+
+Fot the Rpi Image you will also need to update to the most recent version 
+
+```
+sudo apt-get update
+sudo apt-get install pigpio python-pigpio python3-pigpio
+```
+
+Drop the gpio node and use your Pi's IP. Example: 192.168.1.123 (127.0.0.1 won't work because this is the local address of every computer'.)
+
+## Securing Node-RED
+To secure Node-RED you need a password hash. There is a terminal script `./services/nodered/terminal.sh` execute it to get into the terminal.
+Copy the helper text `node -e ..... PASSWORD`, paste it and change your password to get a hash.
+
+Open the file `./volumes/nodered/data/settings.js` and follow the writeup on https://nodered.org/docs/user-guide/runtime/securing-node-red for further instructions
+
+
 # Sharing files between Node-RED and the host
 Containers run in a sandboxed environment they can't see the host (the Pi itself) file system. This presents a problem if you want to read a file directly to the host from inside the container. Fortunately there is a method, the containers have been set up with volume mapping. The volume maps a specific directory or file from the host file system into the container. Therefore if you write to that directory both the host and the container can see the files.
 
