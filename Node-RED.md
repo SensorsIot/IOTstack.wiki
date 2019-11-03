@@ -1,6 +1,6 @@
 # References
-[docker](https://hub.docker.com/r/nodered/node-red)
-[website](https://nodered.org/)
+- [Docker](https://hub.docker.com/r/nodered/node-red)
+- [website](https://nodered.org/)
 
 # Build warning
 The Node-RED build will complain about several issues. This is completely normal behaviour.
