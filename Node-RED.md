@@ -47,3 +47,19 @@ If inside Node-RED you were to write to the `/data` folder then the host would s
 The flow writes the file `/data/test.txt` and it is visible in the host as `~/IOTstack/volumes/nodered/data/test.txt`
 
 Remember, files and directories in the volume are persistent between restarts. If you save your data elsewhere it will be destroyed should you restart. Creating a subdirectory in volume i.e. `/data/storage/` would be advised
+
+# Using Bluetooth
+In order to allow Node-RED to access the Pi's Bluetooth module the docker-comose.yml file needs to be modified to allow it access. `network_mode: "host"` needs to be added (make sure the indentation is correct, us spaces not tabs):
+
+```
+  nodered:
+    container_name: nodered
+    build: ./services/nodered/.
+    restart: unless-stopped
+    user: "0"
+    network_mode: "host"
+```
+By activating host mode the Node-RED container can no longer access containers by name `http://influxdb:8086` will no longer work. Node-RED thinks it now is the host and therefore access to the following services will look as follows:
+* influxdb `http://127.0.0.1:8086`
+* GPIO `127.0.0.1` port `8888`
+* MQTT `127.0.0.1`
