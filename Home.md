@@ -27,6 +27,7 @@ The README is moving to the Wiki, It's easier to add content and example to the 
 * [VPN and Dynamic DNS](https://github.com/gcgarner/IOTstack/wiki/Accessing-your-Device-from-the-internet)
 ***
 # Miscellaneous 
-* log2ram
+* [log2ram](https://github.com/gcgarner/IOTstack/wiki/Misc)
+* [Dropbox-Uploader](https://github.com/gcgarner/IOTstack/wiki/Misc)
 ***
 # Acknowledgements 
