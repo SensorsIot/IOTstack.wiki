@@ -1,2 +1,32 @@
-Welcome to the IOTstack wiki!
+# Wiki
 
+The README is moving to the Wiki, It's easier to add content and example to the Wiki vs the README.md
+
+* [Getting Started](https://github.com/gcgarner/IOTstack/wiki/Getting-Started)
+* [Docker Networks](https://github.com/gcgarner/IOTstack/wiki/Networking)
+* [How the script works](https://github.com/gcgarner/IOTstack/wiki/How-the-script-works)
+* [Understanding Containers](https://github.com/gcgarner/IOTstack/wiki/Understanding-Containers)
+***
+# Containers
+* [Portainer](https://github.com/gcgarner/IOTstack/wiki/Portainer)
+* [Node-RED](https://github.com/gcgarner/IOTstack/wiki/Node-RED)
+* [Grafana](https://github.com/gcgarner/IOTstack/wiki/Grafana)
+* [Mosquitto](https://github.com/gcgarner/IOTstack/wiki/Mosquitto)
+* [PostgreSQL](https://github.com/gcgarner/IOTstack/wiki/PostgreSQL)
+* [Adminer](https://github.com/gcgarner/IOTstack/wiki/Adminer)
+* [openHAB](https://github.com/gcgarner/IOTstack/wiki/openHAB)
+* [Home Assistant](https://github.com/gcgarner/IOTstack/wiki/Home-Assistant)
+* Pi-Hole (coming soon)
+* zigbee2MQTT (coming soon)
+***
+# Backups
+* [Docker backups](https://github.com/gcgarner/IOTstack/wiki/Backups)
+* Recovery (coming soon)
+***
+# Remote Access
+* [VPN and Dynamic DNS](https://github.com/gcgarner/IOTstack/wiki/Accessing-your-Device-from-the-internet)
+***
+# Miscellaneous 
+* log2ram
+***
+# Acknowledgements 
