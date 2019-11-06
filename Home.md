@@ -3,6 +3,7 @@
 The README is moving to the Wiki, It's easier to add content and example to the Wiki vs the README.md
 
 * [Getting Started](https://github.com/gcgarner/IOTstack/wiki/Getting-Started)
+* [Updating the project](https://github.com/gcgarner/IOTstack/wiki/Updating-the-Project)
 * [Docker Networks](https://github.com/gcgarner/IOTstack/wiki/Networking)
 * [How the script works](https://github.com/gcgarner/IOTstack/wiki/How-the-script-works)
 * [Understanding Containers](https://github.com/gcgarner/IOTstack/wiki/Understanding-Containers)
