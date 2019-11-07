@@ -17,8 +17,8 @@ The README is moving to the Wiki, It's easier to add content and example to the 
 * [Adminer](https://github.com/gcgarner/IOTstack/wiki/Adminer)
 * [openHAB](https://github.com/gcgarner/IOTstack/wiki/openHAB)
 * [Home Assistant](https://github.com/gcgarner/IOTstack/wiki/Home-Assistant)
-* Pi-Hole (coming soon)
-* zigbee2MQTT (coming soon)
+* [Pi-Hole](https://github.com/gcgarner/IOTstack/wiki/Pi-hole)
+* zigbee2MQTT (Description coming soon)
 ***
 # Backups
 * [Docker backups](https://github.com/gcgarner/IOTstack/wiki/Backups)
