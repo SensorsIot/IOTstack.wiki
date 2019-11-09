@@ -19,6 +19,8 @@ The README is moving to the Wiki, It's easier to add content and example to the 
 * [Home Assistant](https://github.com/gcgarner/IOTstack/wiki/Home-Assistant)
 * [Pi-Hole](https://github.com/gcgarner/IOTstack/wiki/Pi-hole)
 * zigbee2MQTT (Description coming soon)
+* [Plex](https://github.com/gcgarner/IOTstack/wiki/Plex)
+* [TasmoAdmin](https://github.com/gcgarner/IOTstack/wiki/TasmoAdmin)
 ***
 # Backups
 * [Docker backups](https://github.com/gcgarner/IOTstack/wiki/Backups)
