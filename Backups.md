@@ -29,3 +29,22 @@ Be sure to follow [this setup guide](https://medium.com/@artur.klauser/mounting-
 
 ## Restoring a backup
 The "volumes" directory contains all the persistent data necessary to recreate the container. The docker-compose.yml and the environment files are optional as they can be regenerated with the menu. Simply copy the volumes directory into the IOTstack directory, Rebuild the stack and start. 
+
+# Added your Dropbox token incorrectly or aborted the install at the token screen
+
+Make sure you are running the latest version of the project [link](https://github.com/gcgarner/IOTstack/wiki/Updating-the-Project)
+
+`ls -al ~/`
+
+![image](https://user-images.githubusercontent.com/46672225/68545218-9b7f1080-03d3-11ea-829b-654770c5449f.png)
+
+remove the old token file if it exists
+
+`rm ~/.dropbox_uploader`
+
+rerun the dropbox uploader
+
+`~/Dropbox-Uploader/dropbox_uploader.sh`
+
+![image](https://user-images.githubusercontent.com/46672225/68545272-1c3e0c80-03d4-11ea-8585-f3eecae6d016.png)
+
