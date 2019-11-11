@@ -32,19 +32,30 @@ The "volumes" directory contains all the persistent data necessary to recreate t
 
 # Added your Dropbox token incorrectly or aborted the install at the token screen
 
-Make sure you are running the latest version of the project [link](https://github.com/gcgarner/IOTstack/wiki/Updating-the-Project)
+Make sure you are running the latest version of the project [link](https://github.com/gcgarner/IOTstack/wiki/Updating-the-Project).
 
-`ls -al ~/`
+Run `~/Dropbox-Uploader/dropbox_uploader.sh unlink` and if you have added it key then it will prompt you to confirm its removal. If no key was found it will ask you for a new key.
 
-![image](https://user-images.githubusercontent.com/46672225/68545218-9b7f1080-03d3-11ea-829b-654770c5449f.png)
+Confirm by running `~/Dropbox-Uploader/dropbox_uploader.sh` it should ask you for your key if you removed it or show you the following prompt if it has the key:
 
-remove the old token file if it exists
+```
+ $ ~/Dropbox-Uploader/dropbox_uploader.sh
+Dropbox Uploader v1.0
+Andrea Fabrizi - andrea.fabrizi@gmail.com
 
-`rm ~/.dropbox_uploader`
+Usage: /home/pi/Dropbox-Uploader/dropbox_uploader.sh [PARAMETERS] COMMAND...
 
-rerun the dropbox uploader
+Commands:
+	 upload   <LOCAL_FILE/DIR ...>  <REMOTE_FILE/DIR>
+	 download <REMOTE_FILE/DIR> [LOCAL_FILE/DIR]
+	 delete   <REMOTE_FILE/DIR>
+	 move     <REMOTE_FILE/DIR> <REMOTE_FILE/DIR>
+	 copy     <REMOTE_FILE/DIR> <REMOTE_FILE/DIR>
+	 mkdir    <REMOTE_DIR>
+....
 
-`~/Dropbox-Uploader/dropbox_uploader.sh`
+```
 
-![image](https://user-images.githubusercontent.com/46672225/68545272-1c3e0c80-03d4-11ea-8585-f3eecae6d016.png)
+Ensure you **are not** running as sudo as this will store your api in the /root directory as `/root/.dropbox_uploader`
 
+If you ran the command with sudo the remove the old token file if it exists with either `sudo rm /root/.dropbox_uploader` or `sudo ~/Dropbox-Uploader/dropbox_uploader.sh unlink`
