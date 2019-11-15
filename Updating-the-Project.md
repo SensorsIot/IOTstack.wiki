@@ -5,7 +5,7 @@ Periodically updates are made to project which include new or modified container
 
 Git offers build in functionality to fetch the latest changes.
 
-`git fetch origin master` will fetch the latest changes from GitHub without overwriting files that you have modified yourself.
+`git pull origin master` will fetch the latest changes from GitHub without overwriting files that you have modified yourself. If you have done a local commit then your project may to handle a merge conflict.
 
 This can be verified by running `git status`. You can ignore if it reports duck.sh as being modified.
 
