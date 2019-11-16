@@ -3,7 +3,7 @@ Because containers can easily be rebuilt from docker hub we only have to back up
 # Cloud Backups
 ## Dropbox-Uploader
 This a great utility to easily upload data from your Pi to the cloud. https://magpi.raspberrypi.org/articles/dropbox-raspberry-pi. It can be installed from the Menu under Backups.
-## rclone
+## rclone (Google Drive)
 This is a service to upload to Google Drive. The config is described [here]( https://medium.com/@artur.klauser/mounting-google-drive-on-raspberry-pi-f5002c7095c2). Install it from the menu then follow the link for these sections:
 * Getting a Google Drive Client ID
 * Setting up the Rclone Configuration
