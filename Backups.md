@@ -12,6 +12,8 @@ When naming the service in `rclone config` ensure to call it "gdrive"
 
 **The Auto-mounting instructions for the drive in the link don't work on Rasbian**. Auto-mounting of the drive isn't necessary for the backup script.
 
+If you want your Google Drive to mount on every boot then follow the instructions at the bottom of the wiki page
+
 
 # Influxdb
 `~/IOTstack/scripts/backup_influxdb.sh` does a database snapshot and stores it in ~/IOTstack/backups/influxdb/db . This can be restored with the help a script (that I still need to write)
@@ -64,3 +66,44 @@ Commands:
 Ensure you **are not** running as sudo as this will store your api in the /root directory as `/root/.dropbox_uploader`
 
 If you ran the command with sudo the remove the old token file if it exists with either `sudo rm /root/.dropbox_uploader` or `sudo ~/Dropbox-Uploader/dropbox_uploader.sh unlink`
+
+# Auto-mount Gdrive with rclone
+
+To enable rclone to mount on boot you will need to make a user service. Run the following commands
+
+```bash
+mkdir -p ~/.config/systemd/user
+nano ~/.config/systemd/user/gdrive.service
+```
+Copy the following code into the editor, save and exit
+
+```
+[Unit]
+Description=rclone: Remote FUSE filesystem for cloud storage
+Documentation=man:rclone(1)
+
+[Service]
+Type=notify
+ExecStartPre=/bin/mkdir -p %h/mnt/gdrive
+ExecStart= \
+  /usr/bin/rclone mount \
+  --fast-list \
+  --vfs-cache-mode writes \
+  gdrive: %h/mnt/gdrive
+
+[Install]
+WantedBy=default.target
+```
+enable it to start on boot with: (no sudo)
+```bash
+systemctl --user enable gdrive.service
+```
+start with 
+```bash
+systemctl --user start gdrive.service
+```
+if you no longer want it to start on boot then type:
+```bash
+systemctl --user disable gdrive.service
+```
+
