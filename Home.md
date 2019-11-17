@@ -4,10 +4,18 @@ The README is moving to the Wiki, It's easier to add content and example to the 
 
 * [Getting Started](https://github.com/gcgarner/IOTstack/wiki/Getting-Started)
 * [Updating the project](https://github.com/gcgarner/IOTstack/wiki/Updating-the-Project)
-* [Docker Networks](https://github.com/gcgarner/IOTstack/wiki/Networking)
 * [How the script works](https://github.com/gcgarner/IOTstack/wiki/How-the-script-works)
 * [Understanding Containers](https://github.com/gcgarner/IOTstack/wiki/Understanding-Containers)
+
 ***
+
+# Docker
+
+* [Commands](https://github.com/gcgarner/IOTstack/wiki/Docker-commands)
+* [Docker Networks](https://github.com/gcgarner/IOTstack/wiki/Networking)
+
+***
+
 # Containers
 * [Portainer](https://github.com/gcgarner/IOTstack/wiki/Portainer)
 * [Node-RED](https://github.com/gcgarner/IOTstack/wiki/Node-RED)
@@ -22,16 +30,25 @@ The README is moving to the Wiki, It's easier to add content and example to the 
 * [Plex](https://github.com/gcgarner/IOTstack/wiki/Plex)
 * [TasmoAdmin](https://github.com/gcgarner/IOTstack/wiki/TasmoAdmin)
 * [RTL_433](https://github.com/gcgarner/IOTstack/wiki/RTL_433-docker)
+
 ***
+
 # Backups
+
 * [Docker backups](https://github.com/gcgarner/IOTstack/wiki/Backups)
 * Recovery (coming soon)
 ***
+
 # Remote Access
+
 * [VPN and Dynamic DNS](https://github.com/gcgarner/IOTstack/wiki/Accessing-your-Device-from-the-internet)
+
 ***
+
 # Miscellaneous 
+
 * [log2ram](https://github.com/gcgarner/IOTstack/wiki/Misc)
 * [Dropbox-Uploader](https://github.com/gcgarner/IOTstack/wiki/Misc)
+
 ***
-# Acknowledgements 
+
