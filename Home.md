@@ -42,6 +42,7 @@ The README is moving to the Wiki, It's easier to add content and example to the 
 # Remote Access
 
 * [VPN and Dynamic DNS](https://github.com/gcgarner/IOTstack/wiki/Accessing-your-Device-from-the-internet)
+* [x2go](https://github.com/gcgarner/IOTstack/wiki/x2go)
 
 ***
 
