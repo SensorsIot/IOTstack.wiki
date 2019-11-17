@@ -2,6 +2,10 @@
 - [Docker](https://hub.docker.com/r/portainer/portainer/)
 - [Website](https://www.portainer.io/)
 
+# Portainer restart by itself
+
+There is an issue with the armhf Portainer image where it randomly restarts. This does not affect its operation. The bug has been reported.
+
 # About
 
 Portainer is a great application for managing Docker. In your web browser navigate to `#yourip:9000`. You will be asked to choose a password. In the next window select 'Local' and connect, it shouldn't ask you this again. From here you can play around, click local, and take a look around. This can help you find unused images/containers. On the Containers section, there are 'Quick actions' to view logs and other stats. Note: This can all be done from the CLI but portainer just makes it much much easier. 
