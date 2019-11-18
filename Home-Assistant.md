@@ -12,3 +12,34 @@ You will be asked to select you device type during the installation. Hass.io is 
 
 # Installation
 The installation of Hass.io takes up to 20 minutes (depending on your internet connection). Refrain from restarting your Pi until it had come online and you are able to create a user account 
+
+# Removal
+
+To remove Hass.io you first need to stop the service that controls it. Run the following in the terminal: 
+
+```bash
+sudo systemctl stop hassio-supervisor.service
+sudo systemctl disable hassio-supervisor.service
+```
+
+This should stop the main service however there are two additional container that still need to be address
+
+This will stop the service and disable it from starting on the next boot
+
+Next you need to stop the hassio_dns and hassio_supervisor
+
+```bash
+docker stop hassio_supervisor
+docker stop hassio_dns
+```
+
+If you want to remove the containers
+
+```bash
+docker rm hassio_supervisor
+docker rm hassio_dns
+```
+
+Double check with `docker ps` to see if there are other hassio containers running. They can stopped and removed in the same fashion for the dns and supervisor
+
+You can use Portainer to view what is running and clean up the unused images.
