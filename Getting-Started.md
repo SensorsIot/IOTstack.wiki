@@ -42,11 +42,12 @@ To start the stack run:
 `docker-compose up -d` or `./scripts/start.sh`
 
 To stop:
-`docker-compose down` or `./scripts/stop.sh`
+`docker-compose stop` stops without removing containers
+
+To remove the stack: 
+`docker-compose down` stops containers, deletes them and removes the network
 
 The first time you run 'start' the stack docker will download all the images for the web. Depending on how many containers you selected and your internet speed this can take a long while.
-
-The 'docker-compose down' command stops the containers then deletes them. The alternative is to run 'docker-compose stop' which does not delete the containers.
 
 ## Persistent data
 Docker allows you to map folders inside your containers to folders on the disk. This is done with the "volume" key. There are two types of volumes. Any modification to the container reflects in the volume.
@@ -57,14 +58,18 @@ Have a look a the wiki on how to share files between Node-RED and the Pi. [Wiki]
 ## Updating the images
 If a new version of a container image is available on docker hub it can be updated by a pull command.
 
-Use the `docker-compose down` command to stop the stack
+Use the `docker-compose stop` command to stop the stack
 
 Pull the latest version from docker hub with one of the following command
 
 `docker-compose pull` or the script `./scripts/update.sh`
 
+Start the new stack based on the updated images
+
+`docker-compose up -d`
+
 ## Node-RED error after modifications to setup files
-The Node-RED image differs from the rest of the images in this project. It uses the "build" key. It uses a dockerfile for the setup to inject the nodes for preinstallation. If you get an error for Node-RED run `docker-compose build` then `docker-compose up -d`
+The Node-RED image differs from the rest of the images in this project. It uses the "build" key. It uses a dockerfile for the setup to inject the nodes for pre-installation. If you get an error for Node-RED run `docker-compose build` then `docker-compose up -d`
 
 ## Deleting containers, volumes and images
 
