@@ -31,6 +31,7 @@ Next you need to stop the hassio_dns and hassio_supervisor
 ```bash
 docker stop hassio_supervisor
 docker stop hassio_dns
+docker stop homeassistant
 ```
 
 If you want to remove the containers
@@ -38,7 +39,12 @@ If you want to remove the containers
 ```bash
 docker rm hassio_supervisor
 docker rm hassio_dns
+docker stop homeassistant
 ```
+
+After rebooting you should be able to reinstall
+
+The stored file are located in `/usr/share/hassio` which can be removed if you need to
 
 Double check with `docker ps` to see if there are other hassio containers running. They can stopped and removed in the same fashion for the dns and supervisor
 
