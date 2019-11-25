@@ -4,7 +4,12 @@ Secondly, how do you get into your home network? Your router has a firewall that
 
 # DuckDNS
 If you want to have a dynamic DNS point to your Public IP I added a helper script.
-Register with duckdns.org and create a subdomain name. Then edit the `nano ~/IOTstack/duck/duck.sh` file and add your `domain=` and `token=`.
+Register with duckdns.org and create a subdomain name. Then edit the `nano ~/IOTstack/duck/duck.sh` file and add your
+
+```bash
+DOMAINS="YOUR_DOMAINS"
+DUCKDNS_TOKEN="YOUR_DUCKDNS_TOKEN"
+```
 
 first test the script to make sure it works `sudo ~/IOTstack/duck/duck.sh` then `cat /var/log/duck.log`. If you get KO then something has gone wrong and you should check out your settings in the script. If you get an OK then you can do the next step. 
 
