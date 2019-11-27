@@ -31,6 +31,7 @@ The README is moving to the Wiki, It's easier to add content and example to the 
 * [TasmoAdmin](https://github.com/gcgarner/IOTstack/wiki/TasmoAdmin)
 * [RTL_433](https://github.com/gcgarner/IOTstack/wiki/RTL_433-docker)
 * [EspruinoHub (testing)](https://github.com/gcgarner/IOTstack/wiki/EspruinoHub)
+* [Next-Cloud](https://github.com/gcgarner/IOTstack/wiki/NextCloud)
 
 ***
 
