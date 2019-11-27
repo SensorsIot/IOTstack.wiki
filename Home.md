@@ -33,6 +33,7 @@ The README is moving to the Wiki, It's easier to add content and example to the 
 * [EspruinoHub (testing)](https://github.com/gcgarner/IOTstack/wiki/EspruinoHub)
 * [Next-Cloud](https://github.com/gcgarner/IOTstack/wiki/NextCloud)
 * [MariaDB](https://github.com/gcgarner/IOTstack/wiki/MariaDB)
+* [MotionEye](https://github.com/gcgarner/IOTstack/wiki/MotionEye)
 
 ***
 
