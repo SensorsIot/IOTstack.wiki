@@ -53,6 +53,10 @@ Note that you data will be stored in `./volumes/nextcloud/html/data/{account}`
 
 Also note that file permissions are "www-data" so you cant simply copy data into this folder directly, you should use the web interface or the app.
 
-It would be a good idea to mount an external drive to store the data in rather than on your sd card. details to follow shortly
+It would be a good idea to mount an external drive to store the data in rather than on your sd card. details to follow shortly. Something like:
 
-If your database gets corrupted then your nextcloud is pretty much stuffed
+![image](https://user-images.githubusercontent.com/46672225/69873297-a3d6b700-12c0-11ea-98c9-40f358137b77.png)
+
+The external drive will have to be an ext4 formatted drive because smb, fat32 and NTFS can't handle linux file permissions. If the permissions aren't set to "www-data" then the container wont be able to write to the disk.
+
+Just a warning: If your database gets corrupted then your nextcloud is pretty much stuffed
