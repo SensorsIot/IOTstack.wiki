@@ -6,8 +6,8 @@ The installer will install any dependencies. If `~/rpieasy` exists it will updat
 
 RPIEasy can be run by `sudo ~/rpieasy/RPIEasy.py`
 
-The project doesn't give advice on running in the background or on start-up. Will update when I have more info.
+To have RPIEasy start on boot in the webui under hardware look for "RPIEasy autostart at boot"
 
 # Ports
 
-RPIEasy runs on port 8080, if you run Hass.io then there will be a conflict. I currently have a request out to find out how to change the port
+RPIEasy will select its ports from the first available one in the list (80,8080,8008). If you run Hass.io then there will be a conflict so check the next available port
