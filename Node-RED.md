@@ -69,3 +69,46 @@ By activating host mode the Node-RED container can no longer access containers b
 Portainer will report that the nodered image is unsed, this is normal due to the method used build the image. This is normal behavior. It is not advised to remove it as it is used as the base for the iotstack_nodered image, you will need to redownload it should you rebuild the nodered image.
 
 <img width="1444" alt="UnusedImage" src="https://user-images.githubusercontent.com/34226495/69213978-cd555b80-0bb9-11ea-8734-1c42ff52bf7d.png">
+
+# Running the exec node against the host Pi
+
+Due to the isolation between containers and the host the exec node will run against the container.
+
+There is a solution to work around this. You can use ssh to execute a script on the pi. It requires a little setup but is possible.
+
+For this example I'll be running a simple script called test.sh
+I create a file called test.sh in my IOTstack directory with nano
+
+The contents are as follows:
+```bash
+#!/bin/bash
+echo "hello"
+```
+
+Its a good idea to add the shebang at the top. make it executable with `chmod +x test.sh`
+
+This nodered running open the nodered terminal with `./services/nodered/terminal.sh` or `docker exec -it nodered /bin/bash` or use portainer
+
+create the ssh folder in the data directory (the /data directory is persistently mapped volume)
+
+`mkdir -p /data/ssh`
+
+create key, this will require naming the output file
+
+`ssh-keygen -f /data/ssh/nodered` put in any additional config you want key type strength
+copy the key to the Pi. When asked for a password leave it blank
+
+copy the ssh-key to your pi
+
+`ssh-copy-id -i /data/ssh/nodered pi@192.168.x.x` replace with your static IP address. You will have to reply yes to the prompt. You may also see an error referring to regular expressions however you can ignore it.
+
+now to execute a script on the pi run `ssh -i /data/ssh/nodered pi@192.168.x.x /home/pi/IOTstack/test.sh`
+
+type exit to leave the terminal
+
+(you could also restart your pi with `ssh -i /data/ssh/nodered pi@192.168.x.x sudo reboot`)
+
+in node red in your exec node you can run the command `ssh -i /data/ssh/nodered pi@192.168.x.x /home/pi/IOTstack/test.sh` other the script or command of your choice
+
+
+
