@@ -83,7 +83,10 @@ The contents are as follows:
 ```bash
 #!/bin/bash
 echo "hello"
+exit 0
 ```
+
+The exit 0 will stop the exec node from reporting an issue.
 
 Its a good idea to add the shebang at the top. make it executable with `chmod +x test.sh`
 
@@ -110,5 +113,5 @@ type exit to leave the terminal
 
 in node red in your exec node you can run the command `ssh -i /data/ssh/nodered pi@192.168.x.x /home/pi/IOTstack/test.sh` other the script or command of your choice
 
-
+![image](https://user-images.githubusercontent.com/46672225/70431264-55c27000-1a85-11ea-8706-b087dc39479d.png)
 
