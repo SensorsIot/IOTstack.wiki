@@ -26,7 +26,7 @@ The README is moving to the Wiki, It's easier to add content and example to the 
 * [openHAB](https://github.com/gcgarner/IOTstack/wiki/openHAB)
 * [Home Assistant](https://github.com/gcgarner/IOTstack/wiki/Home-Assistant)
 * [Pi-Hole](https://github.com/gcgarner/IOTstack/wiki/Pi-hole)
-* zigbee2MQTT (busy sorting out some issues with devices not mapping)
+* [zigbee2MQTT](https://github.com/gcgarner/IOTstack/wiki/Zigbee2MQTT)
 * [Plex](https://github.com/gcgarner/IOTstack/wiki/Plex)
 * [TasmoAdmin](https://github.com/gcgarner/IOTstack/wiki/TasmoAdmin)
 * [RTL_433](https://github.com/gcgarner/IOTstack/wiki/RTL_433-docker)
