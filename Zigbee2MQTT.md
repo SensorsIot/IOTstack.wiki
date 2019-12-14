@@ -28,3 +28,7 @@ If the container starts then run `docker logs zigbe2mqtt` so see the log output 
 To edit the configuration file `sudo nano volumes/zigbee2mqtt/data/configuration.yaml` you many need to restart the container for changes to take affect `docker-compose restart zigbee2mqtt`
 
 Unfortunately I don't own a zigbee device and cannot offer support on the setup you will need to follow the website instructions for further instructions https://www.zigbee2mqtt.io/
+
+# terminal access
+
+to access the terminal run `docker exec -it zigbee2mqtt /bin/sh` or select `/bin/sh
