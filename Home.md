@@ -36,6 +36,7 @@ The README is moving to the Wiki, It's easier to add content and example to the 
 * [MotionEye](https://github.com/gcgarner/IOTstack/wiki/MotionEye)
 * [Blynk Server](https://github.com/gcgarner/IOTstack/wiki/Blynk_server)
 * [diyHue](https://github.com/gcgarner/IOTstack/wiki/diyHue)
+* [Python](https://github.com/gcgarner/IOTstack/wiki/Python)
 
 ***
 
